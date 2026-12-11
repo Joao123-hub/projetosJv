@@ -1,0 +1,29 @@
+PÁGINA DE PROJETOS — JOÃO VITOR DE OLIVEIRA
+
+Arquivos:
+- index.html
+- css/style.css
+- js/script.js
+- img/ (imagens e capas usadas nos cards)
+
+Como usar:
+1. Extraia a pasta.
+2. Abra index.html no navegador.
+3. Para integrar ao site do grupo, mantenha os caminhos relativos das pastas.
+
+IMPORTANTE SOBRE O FUNDO:
+O CSS foi copiado do modelo da Bia para manter paleta, cards, botões, modais e responsividade.
+O CSS original aponta para ../img/fundo.jpeg. Essa imagem de fundo não veio nos arquivos enviados.
+Para ficar idêntico ao fundo da Bia, coloque a imagem original em:
+img/fundo.jpeg
+(ou ajuste o caminho no css/style.css se a pasta compartilhada do grupo estiver em outro local).
+
+Os links de GitHub e redes sociais ficaram como placeholders porque nenhum endereço pessoal foi enviado.
+
+Repositório GitHub informado: https://github.com/Joao123-hub/ProjetosJoao
+
+PÁGINA DE CONTATO:
+- contato.html
+- css/contato.css
+- js/contato.js
+A navegação do portfólio direciona para a página de contato. O formulário prepara uma mensagem no aplicativo de e-mail do visitante.
